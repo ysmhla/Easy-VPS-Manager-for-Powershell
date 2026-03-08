@@ -1,0 +1,6 @@
+﻿# Local data - never commit these
+vps_db.txt
+vps_db.json
+config.txt
+backups/
+*.bak
